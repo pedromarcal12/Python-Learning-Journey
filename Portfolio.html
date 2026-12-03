@@ -1,11 +1,184 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-<title> Pedro's portfolio </title>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedro — Python portfolio</title>
+  <style>
+    :root {
+      --ink: #1f2a1f;
+      --muted: #5c6758;
+      --paper: #f6f1e7;
+      --card: #fffaf3;
+      --line: #d9d0c3;
+      --green: #2f6f4e;
+      --rust: #c45c26;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: Georgia, "Times New Roman", serif;
+      color: var(--ink);
+      background: var(--paper);
+      line-height: 1.55;
+    }
+    header, main, footer {
+      max-width: 920px;
+      margin: 0 auto;
+      padding: 0 1.5rem;
+    }
+    header { padding-top: 3.5rem; padding-bottom: 2rem; }
+    p.kicker {
+      font-family: Calibri, "Segoe UI", sans-serif;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      font-size: 0.78rem;
+      color: var(--green);
+      margin: 0 0 0.4rem;
+    }
+    h1 { font-size: 2.6rem; margin: 0 0 0.6rem; font-weight: 600; }
+    .lede { font-size: 1.15rem; color: var(--muted); max-width: 38rem; }
+    h2 {
+      font-size: 1.35rem;
+      margin: 2.5rem 0 1rem;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 0.4rem;
+    }
+    .skills {
+      font-family: Calibri, "Segoe UI", sans-serif;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      padding: 0;
+      list-style: none;
+    }
+    .skills li {
+      background: #e7efe8;
+      color: var(--green);
+      padding: 0.2rem 0.65rem;
+      border-radius: 999px;
+      font-size: 0.9rem;
+    }
+    .card {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 12px;
+      padding: 1.25rem 1.35rem 1.4rem;
+      margin-bottom: 1.25rem;
+    }
+    .card h3 { margin: 0 0 0.35rem; font-size: 1.25rem; }
+    .meta {
+      font-family: Calibri, "Segoe UI", sans-serif;
+      font-size: 0.85rem;
+      color: var(--rust);
+      margin: 0 0 0.75rem;
+    }
+    .card p { margin: 0 0 0.8rem; }
+    .card a { color: var(--green); }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+      gap: 0.75rem;
+      margin: 1rem 0;
+      font-family: Calibri, "Segoe UI", sans-serif;
+    }
+    .stats div {
+      background: #eef4ee;
+      padding: 0.7rem 0.8rem;
+      border-radius: 8px;
+    }
+    .stats strong { display: block; font-size: 1.15rem; }
+    .charts {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.8rem;
+      margin-top: 0.8rem;
+    }
+    .charts img {
+      width: 100%;
+      border-radius: 8px;
+      border: 1px solid var(--line);
+      background: #fff;
+    }
+    @media (max-width: 700px) {
+      .charts { grid-template-columns: 1fr; }
+      h1 { font-size: 2rem; }
+    }
+    footer {
+      padding: 2.5rem 1.5rem 3rem;
+      color: var(--muted);
+      font-size: 0.95rem;
+    }
+  </style>
 </head>
-
 <body>
-<H1> Hi there!</H1>
-<p> Here I will write about me and some of my most exciting projects during and after finishing college !</p>
+  <header>
+    <p class="kicker">Python learning journey</p>
+    <h1>Hi, I’m Pedro.</h1>
+    <p class="lede">
+      I taught myself Python with games and a small desktop app.
+      This page collects that work, plus a pandas project you can open and rerun.
+    </p>
+  </header>
+  <main>
+    <h2>Skills I’m practicing</h2>
+    <ul class="skills">
+      <li>Python</li>
+      <li>pandas</li>
+      <li>matplotlib / seaborn</li>
+      <li>Jupyter</li>
+      <li>Tkinter</li>
+    </ul>
 
+    <h2>Featured project</h2>
+    <article class="card">
+      <h3>2025 expense analysis</h3>
+      <p class="meta">Data analysis · pandas · demo dataset</p>
+      <p>
+        Cleaned a year of messy purchases (mixed dates, category aliases, missing values, refunds),
+        then measured where the money went. Rent is almost half the budget; day-to-day spend is led by groceries,
+        with dining close behind and weekends slightly more expensive than their share of the calendar.
+      </p>
+      <div class="stats">
+        <div><strong>$38,184</strong> total spend</div>
+        <div><strong>614</strong> transactions kept</div>
+        <div><strong>46%</strong> of spend is rent</div>
+        <div><strong>36%</strong> spent on weekends</div>
+      </div>
+      <p>
+        <a href="expense-analysis/notebooks/expense_analysis.ipynb">Open the notebook</a>
+        ·
+        <a href="expense-analysis/README.md">Project write-up</a>
+        ·
+        <a href="expense-analysis/analyze.py">Reproducible script</a>
+      </p>
+      <div class="charts">
+        <img src="expense-analysis/outputs/charts/monthly_spend.png" alt="Line chart of monthly spending in 2025">
+        <img src="expense-analysis/outputs/charts/spend_excluding_rent.png" alt="Bar chart of spending by category excluding rent">
+        <img src="expense-analysis/outputs/charts/spend_by_category.png" alt="Bar chart of spending by category including rent">
+        <img src="expense-analysis/outputs/charts/weekday_weekend.png" alt="Weekday versus weekend spending">
+      </div>
+    </article>
+
+    <h2>Other Python work</h2>
+    <article class="card">
+      <h3>Expenses tracker</h3>
+      <p class="meta">Desktop app · Tkinter</p>
+      <p>
+        A small GUI to add date, category, and amount, then view totals.
+        Next step: export to CSV so the analysis notebook can read live data.
+      </p>
+      <p><a href="expensestracker.py">expensestracker.py</a></p>
+    </article>
+    <article class="card">
+      <h3>Hangman</h3>
+      <p class="meta">Beginner project · loops and strings</p>
+      <p>Terminal Hangman from <em>The Self-Taught Programmer</em> exercises.</p>
+      <p><a href="Hangman.py">Hangman.py</a></p>
+    </article>
+  </main>
+  <footer>
+    Built as I learn. The expense numbers above are from the demo CSV, not a bank account.
+  </footer>
 </body>
+</html>
