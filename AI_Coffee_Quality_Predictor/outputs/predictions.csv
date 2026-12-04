@@ -1,0 +1,269 @@
+species,country_of_origin,variety,processing_method,color,altitude_mean_meters,harvest_year,moisture,category_one_defects,category_two_defects,quakers,actual,predicted,error,abs_error
+Arabica,Guatemala,Bourbon,Washed / Wet,Blue-Green,1500.0,2014.0,0.09,0,4,0.0,82.17,83.43,1.26,1.26
+Arabica,Mexico,Typica,Washed / Wet,Green,1400.0,2013.0,0.12,0,6,0.0,81.67,80.14,-1.53,1.53
+Arabica,Mexico,Bourbon,Washed / Wet,Green,1400.0,2012.0,0.11,0,4,0.0,81.67,81.91,0.24,0.24
+Arabica,Honduras,Pacas,Washed / Wet,Green,1350.0,2014.0,0.11,1,16,0.0,73.42,79.81,6.39,6.39
+Arabica,Mexico,Mundo Novo,Washed / Wet,Green,1300.0,2017.0,0.11,0,5,0.0,83.92,81.48,-2.44,2.44
+Robusta,India,,,Green,1000.0,2015.0,0.0,0,0,0.0,83.25,81.18,-2.07,2.07
+Arabica,"Tanzania, United Republic Of",Other,Washed / Wet,Green,1800.0,2014.0,0.12,0,5,0.0,81.58,82.09,0.51,0.51
+Arabica,Colombia,Caturra,Washed / Wet,Green,1750.0,2012.0,0.12,0,1,0.0,82.25,83.76,1.51,1.51
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Blue-Green,,2014.0,0.0,1,2,0.0,74.42,82.04,7.62,7.62
+Arabica,Brazil,,Natural / Dry,Green,,2016.0,0.11,0,14,4.0,82.33,81.25,-1.08,1.08
+Arabica,Brazil,Yellow Bourbon,Natural / Dry,Green,1.0,2015.0,0.0,0,1,0.0,82.08,81.82,-0.26,0.26
+Arabica,Colombia,Other,Washed / Wet,,1600.0,2014.0,0.0,0,1,0.0,82.83,83.88,1.05,1.05
+Arabica,Guatemala,Pacamara,Natural / Dry,Green,1770.0,2014.0,0.11,0,1,0.0,85.33,83.27,-2.06,2.06
+Arabica,Taiwan,,Natural / Dry,Blue-Green,,2014.0,0.0,0,0,0.0,83.92,82.15,-1.77,1.77
+Arabica,Taiwan,Typica,Semi-washed / Semi-pulped,,850.0,2014.0,0.0,0,0,0.0,81.58,80.86,-0.72,0.72
+Arabica,Mexico,Caturra,Semi-washed / Semi-pulped,Green,940.0,2012.0,0.11,0,4,0.0,81.67,81.97,0.3,0.3
+Arabica,Mexico,Typica,Washed / Wet,Green,1150.0,2012.0,0.12,0,0,0.0,82.58,82.66,0.08,0.08
+Arabica,"Tanzania, United Republic Of",Other,Washed / Wet,Green,1700.0,2014.0,0.12,0,0,0.0,82.67,81.5,-1.17,1.17
+Arabica,Taiwan,Typica,Natural / Dry,Green,775.0,2014.0,0.0,0,9,0.0,82.92,81.76,-1.16,1.16
+Arabica,Costa Rica,Caturra,Washed / Wet,Green,1200.0,2014.0,0.12,1,2,0.0,81.5,81.35,-0.15,0.15
+Arabica,Colombia,Caturra,Washed / Wet,Green,1750.0,2012.0,0.0,0,1,0.0,83.33,83.43,0.1,0.1
+Arabica,Colombia,Caturra,Washed / Wet,Green,1300.0,2013.0,0.1,0,2,0.0,82.75,82.5,-0.25,0.25
+Arabica,Colombia,Caturra,Washed / Wet,Green,1775.0,2013.0,0.11,1,1,0.0,83.0,83.01,0.01,0.01
+Arabica,Costa Rica,Caturra,Washed / Wet,Bluish-Green,1300.0,2014.0,0.1,0,2,0.0,85.33,84.68,-0.65,0.65
+Arabica,Mexico,Catuai,Washed / Wet,Green,1100.0,2012.0,0.11,0,3,0.0,79.92,81.6,1.68,1.68
+Arabica,Brazil,Yellow Bourbon,Pulped natural / honey,Bluish-Green,905.0,2015.0,0.11,0,2,2.0,82.83,82.88,0.05,0.05
+Arabica,Mexico,Typica,Washed / Wet,Green,1400.0,2013.0,0.12,0,9,0.0,81.58,80.34,-1.24,1.24
+Arabica,Mexico,Bourbon,Washed / Wet,Green,1300.0,2013.0,0.12,0,6,0.0,83.25,81.22,-2.03,2.03
+Arabica,Colombia,Caturra,,Green,,2016.0,0.0,1,0,2.0,83.83,83.73,-0.1,0.1
+Arabica,Mexico,Typica,Washed / Wet,Green,940.0,2012.0,0.12,0,1,0.0,82.0,80.4,-1.6,1.6
+Arabica,Brazil,Bourbon,Natural / Dry,Green,890.0,2017.0,0.0,0,3,0.0,77.33,83.53,6.2,6.2
+Arabica,Brazil,Mundo Novo,Natural / Dry,Green,,2014.0,0.12,0,1,0.0,82.17,81.34,-0.83,0.83
+Arabica,Mexico,Typica,Washed / Wet,Bluish-Green,1450.0,2012.0,0.12,0,0,0.0,82.42,82.27,-0.15,0.15
+Arabica,Taiwan,Typica,Semi-washed / Semi-pulped,Green,250.0,2013.0,0.11,0,0,0.0,80.08,81.23,1.15,1.15
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1310.64,2013.0,0.11,0,2,0.0,80.17,82.4,2.23,2.23
+Arabica,Indonesia,Bourbon,Washed / Wet,,1300.0,2017.0,0.15,0,3,0.0,82.08,80.51,-1.57,1.57
+Arabica,Colombia,Caturra,Washed / Wet,,1650.0,2014.0,0.0,2,0,0.0,83.5,83.32,-0.18,0.18
+Arabica,Mexico,Typica,Washed / Wet,Green,1100.0,2012.0,0.13,0,14,0.0,76.42,80.77,4.35,4.35
+Arabica,Mexico,Typica,Washed / Wet,Green,800.0,2012.0,0.13,0,30,0.0,79.42,78.98,-0.44,0.44
+Arabica,Uganda,Other,Washed / Wet,Blue-Green,1650.0,2012.0,0.1,0,0,0.0,86.0,83.81,-2.19,2.19
+Arabica,Brazil,Bourbon,Natural / Dry,Green,1300.0,2011.0,0.12,0,2,0.0,86.42,85.45,-0.97,0.97
+Arabica,Brazil,Catuai,Natural / Dry,Green,1000.0,2014.0,0.0,0,0,0.0,83.0,81.37,-1.63,1.63
+Arabica,Mexico,Caturra,Washed / Wet,,763.0,2012.0,0.13,1,8,0.0,81.42,81.08,-0.34,0.34
+Arabica,Kenya,SL28,Washed / Wet,Green,1600.0,2017.0,0.11,0,3,0.0,80.92,83.2,2.28,2.28
+Arabica,Taiwan,Typica,Other,Green,1000.0,2013.0,0.11,0,0,0.0,83.58,82.61,-0.97,0.97
+Arabica,Taiwan,Typica,Washed / Wet,Bluish-Green,968.0,2016.0,0.1,0,4,0.0,84.08,82.5,-1.58,1.58
+Arabica,United States (Hawaii),,,,426.72,2009.0,0.0,0,0,0.0,86.0,86.39,0.39,0.39
+Arabica,Colombia,,,,1775.0,,0.08,0,0,0.0,81.75,82.49,0.74,0.74
+Arabica,Colombia,,,,1600.0,,0.06,0,1,0.0,83.75,83.02,-0.73,0.73
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Green,,2012.0,0.11,1,9,0.0,84.08,80.68,-3.4,3.4
+Arabica,Mexico,Bourbon,Washed / Wet,Bluish-Green,1300.0,2015.0,0.12,2,8,0.0,82.92,80.83,-2.09,2.09
+Arabica,Colombia,Caturra,Natural / Dry,Green,1550.0,2014.0,0.12,0,3,0.0,83.92,84.32,0.4,0.4
+Arabica,Taiwan,Typica,Washed / Wet,Bluish-Green,650.0,2012.0,0.12,0,0,0.0,82.0,81.15,-0.85,0.85
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Green,,2014.0,0.11,5,9,0.0,72.58,79.6,7.02,7.02
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1310.64,2012.0,0.11,1,4,0.0,78.33,81.13,2.8,2.8
+Arabica,Mexico,Catuai,Washed / Wet,Green,1100.0,2012.0,0.12,0,10,0.0,81.5,81.09,-0.41,0.41
+Arabica,Kenya,SL34,Washed / Wet,Green,1580.0,2012.0,0.0,0,5,0.0,85.0,83.89,-1.11,1.11
+Arabica,Taiwan,Typica,Natural / Dry,Green,750.0,2016.0,0.0,0,0,0.0,83.75,82.36,-1.39,1.39
+Arabica,Laos,Other,Washed / Wet,Blue-Green,1250.0,2015.0,0.12,0,0,0.0,82.0,82.18,0.18,0.18
+Arabica,"Tanzania, United Republic Of",Other,Washed / Wet,Green,1400.0,2014.0,0.13,0,0,0.0,84.17,81.69,-2.48,2.48
+Arabica,Mexico,Bourbon,Washed / Wet,Bluish-Green,1400.0,2012.0,0.1,0,4,0.0,84.25,81.94,-2.31,2.31
+Arabica,"Tanzania, United Republic Of",Arusha,Washed / Wet,Green,1400.0,2012.0,0.11,0,5,0.0,82.83,81.7,-1.13,1.13
+Arabica,Taiwan,Typica,Washed / Wet,Green,800.0,2012.0,0.0,0,0,0.0,82.17,80.79,-1.38,1.38
+Arabica,Mexico,Bourbon,Natural / Dry,Green,1170.0,2012.0,0.13,0,14,0.0,83.5,80.69,-2.81,2.81
+Arabica,Myanmar,Catuai,Natural / Dry,Green,4287.0,2014.0,0.0,0,1,0.0,80.25,81.77,1.52,1.52
+Arabica,El Salvador,Bourbon,Semi-washed / Semi-pulped,,1350.0,2012.0,0.11,0,0,0.0,85.58,82.52,-3.06,3.06
+Arabica,Indonesia,,,,1350.0,2010.0,0.0,0,0,0.0,83.08,84.02,0.94,0.94
+Arabica,Mexico,Bourbon,Natural / Dry,Green,1218.0,2012.0,0.1,0,2,0.0,83.83,82.43,-1.4,1.4
+Arabica,United States (Hawaii),Arusha,Natural / Dry,Bluish-Green,,2011.0,0.13,0,6,0.0,80.75,82.49,1.74,1.74
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1752.6,2012.0,0.11,0,4,0.0,81.67,83.04,1.37,1.37
+Arabica,Kenya,SL28,Natural / Dry,Bluish-Green,1754.0,2014.0,0.11,0,2,0.0,86.08,84.38,-1.7,1.7
+Arabica,Thailand,Peaberry,,,,,0.11,0,0,0.0,83.42,81.88,-1.54,1.54
+Arabica,Mexico,Typica,Washed / Wet,Green,850.0,2012.0,0.14,15,7,0.0,75.0,79.88,4.88,4.88
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Blue-Green,,2012.0,0.12,7,10,0.0,79.83,79.34,-0.49,0.49
+Arabica,Ethiopia,Other,Natural / Dry,,1800.0,2012.0,0.09,0,15,0.0,84.08,85.02,0.94,0.94
+Arabica,Malawi,Caturra,Washed / Wet,Green,995.0,2014.0,0.12,0,12,0.0,81.17,81.55,0.38,0.38
+Arabica,Mexico,Typica,Natural / Dry,,1650.0,2012.0,0.11,0,2,0.0,81.58,82.54,0.96,0.96
+Arabica,China,Catimor,Washed / Wet,Green,1200.0,2015.0,0.11,0,0,0.0,83.17,83.39,0.22,0.22
+Arabica,United States (Puerto Rico),Other,Washed / Wet,Green,853.44,2013.0,0.12,0,1,0.0,83.75,80.78,-2.97,2.97
+Arabica,Nicaragua,,,Bluish-Green,1000.0,2016.0,0.1,0,0,0.0,77.83,82.72,4.89,4.89
+Arabica,Indonesia,,,,1600.0,2010.0,0.0,0,0,0.0,83.5,84.38,0.88,0.88
+Robusta,India,Other,Natural / Dry,Green,1000.0,2015.0,0.11,0,0,0.0,81.58,81.64,0.06,0.06
+Arabica,China,Other,Washed / Wet,Green,1100.0,2013.0,0.0,0,2,0.0,84.5,82.2,-2.3,2.3
+Arabica,Costa Rica,,Washed / Wet,,,2017.0,0.08,1,13,2.0,84.0,82.0,-2.0,2.0
+Arabica,Haiti,Typica,Washed / Wet,Green,1000.0,2012.0,0.12,0,0,0.0,80.75,80.8,0.05,0.05
+Arabica,Thailand,Other,Washed / Wet,Green,,2012.0,0.12,0,0,0.0,84.0,82.37,-1.63,1.63
+Arabica,Brazil,Bourbon,Semi-washed / Semi-pulped,Blue-Green,1250.0,2012.0,0.0,0,4,0.0,82.5,82.58,0.08,0.08
+Arabica,Mexico,Typica,Washed / Wet,Green,1550.0,2014.0,0.11,0,0,0.0,81.83,81.57,-0.26,0.26
+Arabica,Brazil,Bourbon,Natural / Dry,Green,1268.0,2015.0,0.07,0,0,0.0,82.33,82.38,0.05,0.05
+Arabica,Taiwan,Typica,Washed / Wet,Green,600.0,2013.0,0.11,0,0,0.0,82.33,81.68,-0.65,0.65
+Arabica,"Tanzania, United Republic Of",Bourbon,Washed / Wet,Green,1800.0,2014.0,0.12,0,1,0.0,83.17,82.21,-0.96,0.96
+Arabica,Colombia,Caturra,Washed / Wet,Green,1750.0,2013.0,0.11,0,1,0.0,82.5,83.61,1.11,1.11
+Arabica,Brazil,Catuai,Natural / Dry,Green,1020.0,2016.0,0.11,0,4,0.0,81.92,82.28,0.36,0.36
+Arabica,Colombia,,,,,,0.22,0,2,0.0,82.25,81.26,-0.99,0.99
+Arabica,Taiwan,Typica,Washed / Wet,Green,150.0,2013.0,0.11,0,0,0.0,80.08,81.1,1.02,1.02
+Arabica,Guatemala,Catuai,Washed / Wet,Green,1417.32,2012.0,0.1,0,4,0.0,59.83,81.34,21.51,21.51
+Arabica,Taiwan,Typica,Semi-washed / Semi-pulped,Green,150.0,2013.0,0.11,0,0,0.0,81.67,81.72,0.05,0.05
+Arabica,Brazil,Catuai,Natural / Dry,,,2014.0,0.12,0,9,0.0,82.67,79.97,-2.7,2.7
+Robusta,Uganda,,,Green,1250.0,2013.0,0.12,0,3,0.0,83.0,81.61,-1.39,1.39
+Arabica,Brazil,Yellow Bourbon,Natural / Dry,Green,1.0,2015.0,0.0,0,1,0.0,81.83,81.82,-0.01,0.01
+Arabica,Mexico,,,Green,1130.0,2016.0,0.12,0,0,2.0,81.33,81.75,0.42,0.42
+Arabica,Panama,Caturra,Natural / Dry,,1680.0,2014.0,0.09,2,2,0.0,85.5,83.38,-2.12,2.12
+Arabica,Guatemala,Pacas,Washed / Wet,Green,1524.0,2014.0,0.13,0,2,0.0,82.75,82.58,-0.17,0.17
+Arabica,Guatemala,Caturra,Washed / Wet,Green,,2017.0,0.11,0,3,2.0,82.42,83.04,0.62,0.62
+Arabica,Colombia,Caturra,Washed / Wet,Green,1750.0,2011.0,0.0,0,1,0.0,81.75,82.57,0.82,0.82
+Arabica,Costa Rica,Catuai,Washed / Wet,Green,1550.0,2015.0,0.0,0,0,2.0,82.33,83.01,0.68,0.68
+Arabica,Colombia,Caturra,Natural / Dry,Green,442.0,2015.0,0.11,6,0,0.0,84.33,83.44,-0.89,0.89
+Arabica,Colombia,,,,1600.0,2011.0,0.08,1,5,0.0,82.08,83.15,1.07,1.07
+Arabica,China,Typica,Washed / Wet,Green,1850.0,2013.0,0.0,0,5,0.0,78.67,82.58,3.91,3.91
+Arabica,Guatemala,Catuai,Washed / Wet,Bluish-Green,1417.32,2012.0,0.1,0,1,0.0,85.83,81.99,-3.84,3.84
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Bluish-Green,,2012.0,0.11,0,4,0.0,83.25,83.31,0.06,0.06
+Arabica,Brazil,Bourbon,Semi-washed / Semi-pulped,Blue-Green,125.0,2012.0,0.12,0,2,0.0,81.5,81.98,0.48,0.48
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1700.0,2017.0,0.1,0,1,0.0,79.08,81.68,2.6,2.6
+Arabica,United States,Other,Washed / Wet,,2112.0,2014.0,0.0,0,0,0.0,87.08,87.2,0.12,0.12
+Arabica,Colombia,Caturra,Washed / Wet,Green,1750.0,2013.0,0.0,1,1,0.0,83.5,82.86,-0.64,0.64
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1700.0,2017.0,0.13,0,1,0.0,84.17,81.72,-2.45,2.45
+Arabica,Taiwan,Typica,Natural / Dry,Green,350.0,2016.0,0.0,0,0,0.0,84.83,82.27,-2.56,2.56
+Arabica,Colombia,Caturra,Washed / Wet,Green,1550.0,2013.0,0.0,0,2,0.0,79.5,84.12,4.62,4.62
+Arabica,Taiwan,Bourbon,Semi-washed / Semi-pulped,Green,1000.0,2015.0,0.12,0,0,0.0,86.08,82.38,-3.7,3.7
+Arabica,Indonesia,Sumatra,Semi-washed / Semi-pulped,Bluish-Green,,2013.0,0.11,0,0,0.0,81.67,83.11,1.44,1.44
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Green,,2013.0,0.1,0,0,0.0,82.75,81.76,-0.99,0.99
+Arabica,Mexico,Typica,Washed / Wet,Green,1000.0,2012.0,0.12,0,4,0.0,82.17,80.26,-1.91,1.91
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Bluish-Green,,2014.0,0.11,0,1,0.0,83.33,82.03,-1.3,1.3
+Arabica,Colombia,,Washed / Wet,Green,1480.0,2014.0,0.12,0,0,0.0,84.0,83.0,-1.0,1.0
+Arabica,Colombia,,,,1600.0,2010.0,0.09,0,1,0.0,81.92,83.24,1.32,1.32
+Arabica,Mexico,Caturra,Natural / Dry,,700.0,2012.0,0.13,5,5,0.0,83.75,80.79,-2.96,2.96
+Arabica,United States (Hawaii),,,,,,0.0,0,0,0.0,83.33,82.39,-0.94,0.94
+Arabica,Costa Rica,Caturra,Washed / Wet,Blue-Green,185.0,2015.0,0.11,0,4,0.0,80.67,83.24,2.57,2.57
+Arabica,Indonesia,Other,Washed / Wet,Green,1250.0,2017.0,0.11,0,5,0.0,82.5,81.46,-1.04,1.04
+Arabica,Indonesia,Sumatra,Semi-washed / Semi-pulped,Bluish-Green,1500.0,2015.0,0.13,0,8,0.0,83.5,82.59,-0.91,0.91
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1706.88,2013.0,0.11,0,2,0.0,82.92,83.75,0.83,0.83
+Arabica,Colombia,Caturra,Washed / Wet,Green,,2016.0,0.0,0,6,7.0,82.08,83.39,1.31,1.31
+Arabica,Mexico,Typica,Washed / Wet,Green,1250.0,2012.0,0.12,0,9,0.0,80.0,81.59,1.59,1.59
+Arabica,Ethiopia,,,,,2009.0,0.05,0,2,0.0,85.33,86.88,1.55,1.55
+Arabica,China,Catimor,Natural / Dry,Green,1400.0,2015.0,0.1,0,1,0.0,84.25,84.39,0.14,0.14
+Arabica,Mexico,Typica,Washed / Wet,Green,1320.0,2012.0,0.14,0,0,0.0,78.75,81.1,2.35,2.35
+Arabica,Costa Rica,Caturra,Washed / Wet,Blue-Green,1850.0,2015.0,0.0,0,0,0.0,83.5,83.83,0.33,0.33
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Bluish-Green,,2013.0,0.11,0,0,0.0,83.17,82.43,-0.74,0.74
+Arabica,United States (Hawaii),,,,,,0.03,2,0,0.0,82.67,82.04,-0.63,0.63
+Arabica,Colombia,Caturra,Washed / Wet,Bluish-Green,1775.0,2013.0,0.0,2,0,0.0,81.83,82.98,1.15,1.15
+Arabica,El Salvador,Bourbon,Washed / Wet,Green,1450.0,2017.0,0.0,0,6,2.0,81.0,81.25,0.25,0.25
+Arabica,Colombia,Caturra,Washed / Wet,Green,1625.0,2012.0,0.0,0,4,0.0,83.0,83.52,0.52,0.52
+Arabica,Costa Rica,Caturra,Washed / Wet,Bluish-Green,1300.0,2015.0,0.11,0,0,0.0,81.17,83.53,2.36,2.36
+Arabica,Mexico,Typica,Washed / Wet,Green,1550.0,2013.0,0.12,0,6,0.0,82.75,81.03,-1.72,1.72
+Arabica,Thailand,Catimor,Natural / Dry,Green,1200.0,2015.0,0.12,0,0,0.0,84.25,82.41,-1.84,1.84
+Arabica,Taiwan,Typica,Washed / Wet,Green,1200.0,2014.0,0.08,0,0,0.0,82.67,82.68,0.01,0.01
+Arabica,Costa Rica,Caturra,Washed / Wet,Green,1200.0,2014.0,0.11,0,7,0.0,71.75,82.74,10.99,10.99
+Arabica,Colombia,Typica,Natural / Dry,Green,1800.0,2013.0,0.0,4,4,0.0,82.83,82.51,-0.32,0.32
+Arabica,Haiti,Typica,Washed / Wet,,825.0,2013.0,0.1,0,1,0.0,77.25,78.82,1.57,1.57
+Arabica,Colombia,Caturra,Washed / Wet,Green,1850.0,2014.0,0.11,0,0,0.0,83.5,83.42,-0.08,0.08
+Arabica,Nicaragua,Caturra,Washed / Wet,Green,1250.0,2017.0,0.1,0,5,0.0,80.0,80.94,0.94,0.94
+Arabica,Nicaragua,,,Green,,,0.1,0,1,0.0,81.67,82.05,0.38,0.38
+Arabica,Costa Rica,Caturra,Washed / Wet,Blue-Green,1300.0,2015.0,0.0,0,0,0.0,82.08,85.33,3.25,3.25
+Arabica,Taiwan,Typica,Washed / Wet,Bluish-Green,775.0,2012.0,0.11,0,0,0.0,77.67,81.2,3.53,3.53
+Arabica,Brazil,Catuai,Natural / Dry,Green,900.0,2015.0,0.12,2,6,0.0,82.83,80.66,-2.17,2.17
+Arabica,Nicaragua,Other,Washed / Wet,,1100.0,2015.0,0.11,0,1,0.0,81.08,81.53,0.45,0.45
+Arabica,United States (Hawaii),Hawaiian Kona,Washed / Wet,Green,,2012.0,0.1,1,1,0.0,81.67,81.17,-0.5,0.5
+Arabica,El Salvador,Pacas,Washed / Wet,Green,1200.0,2016.0,0.0,0,7,0.0,82.67,82.15,-0.52,0.52
+Arabica,Mexico,Typica,Natural / Dry,Green,1296.0,2014.0,0.11,0,0,0.0,82.67,82.12,-0.55,0.55
+Arabica,Colombia,Caturra,Natural / Dry,Green,442.0,2015.0,0.0,0,2,0.0,83.25,83.67,0.42,0.42
+Arabica,Ethiopia,,Washed / Wet,Green,1900.0,2014.0,0.1,0,4,0.0,85.83,85.77,-0.06,0.06
+Arabica,Mexico,Mundo Novo,Washed / Wet,Green,800.0,2012.0,0.12,4,24,0.0,71.08,79.96,8.88,8.88
+Arabica,Colombia,Caturra,Washed / Wet,Green,,2016.0,0.0,1,2,0.0,83.33,84.04,0.71,0.71
+Arabica,Brazil,Bourbon,Pulped natural / honey,Green,1100.0,2017.0,0.11,0,5,0.0,80.08,82.12,2.04,2.04
+Arabica,United States (Hawaii),Hawaiian Kona,Washed / Wet,Green,,2012.0,0.12,5,7,0.0,80.33,80.72,0.39,0.39
+Arabica,Guatemala,Other,Washed / Wet,Green,1219.2,2014.0,0.1,0,2,0.0,78.33,80.25,1.92,1.92
+Arabica,Taiwan,Typica,Washed / Wet,Blue-Green,1200.0,2012.0,0.11,0,0,0.0,84.42,82.44,-1.98,1.98
+Arabica,Indonesia,Sumatra Lintong,Semi-washed / Semi-pulped,Green,1325.0,2012.0,0.11,0,3,0.0,85.17,82.48,-2.69,2.69
+Arabica,El Salvador,,,,1200.0,2010.0,0.15,0,3,0.0,84.75,83.18,-1.57,1.57
+Arabica,Taiwan,Typica,Washed / Wet,Blue-Green,850.0,2014.0,0.11,0,0,0.0,79.25,81.68,2.43,2.43
+Arabica,Colombia,Caturra,Washed / Wet,Bluish-Green,1800.0,2012.0,0.11,0,3,0.0,82.67,82.96,0.29,0.29
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,,2012.0,0.11,0,1,0.0,81.5,81.63,0.13,0.13
+Arabica,Colombia,,,,,,0.0,0,2,0.0,80.58,82.94,2.36,2.36
+Robusta,Uganda,,,Green,1488.0,2014.0,0.12,0,2,0.0,81.5,82.94,1.44,1.44
+Arabica,Guatemala,Other,Washed / Wet,Green,1219.2,2014.0,0.1,1,4,0.0,79.42,78.89,-0.53,0.53
+Arabica,Colombia,Caturra,Washed / Wet,Green,442.0,2017.0,0.11,0,1,0.0,83.75,83.19,-0.56,0.56
+Arabica,Brazil,Bourbon,Natural / Dry,Green,890.0,2017.0,0.11,0,5,0.0,83.75,82.54,-1.21,1.21
+Arabica,El Salvador,Bourbon,Washed / Wet,Green,1350.0,2017.0,0.0,0,1,0.0,82.92,82.65,-0.27,0.27
+Arabica,Costa Rica,Catuai,Washed / Wet,Blue-Green,1150.0,2015.0,0.1,0,2,0.0,84.67,83.34,-1.33,1.33
+Arabica,Brazil,Catuai,Semi-washed / Semi-pulped,Blue-Green,1100.0,2012.0,0.12,0,2,0.0,83.58,82.23,-1.35,1.35
+Arabica,Colombia,Other,Washed / Wet,Green,1600.0,2014.0,0.11,2,7,0.0,84.0,82.92,-1.08,1.08
+Arabica,Colombia,Caturra,Washed / Wet,Green,1750.0,2013.0,0.11,0,1,0.0,83.25,83.61,0.36,0.36
+Arabica,China,Catimor,Washed / Wet,Green,1500.0,2015.0,0.11,0,2,0.0,82.75,83.93,1.18,1.18
+Arabica,Ethiopia,Gesha,Natural / Dry,Green,1606.5,2014.0,0.1,0,5,0.0,84.17,85.41,1.24,1.24
+Arabica,Mexico,Typica,Washed / Wet,Green,1800.0,2012.0,0.13,3,13,0.0,82.08,80.74,-1.34,1.34
+Arabica,Colombia,Caturra,Washed / Wet,Green,1775.0,2014.0,0.0,0,3,0.0,84.42,83.75,-0.67,0.67
+Arabica,Brazil,Yellow Bourbon,Semi-washed / Semi-pulped,Green,1250.0,2011.0,0.12,0,3,0.0,83.83,84.52,0.69,0.69
+Arabica,Taiwan,,,Blue-Green,,2016.0,0.11,0,0,0.0,83.5,82.69,-0.81,0.81
+Arabica,Guatemala,Pacas,Washed / Wet,Green,1524.0,2014.0,0.12,2,5,0.0,80.92,81.4,0.48,0.48
+Arabica,Colombia,Caturra,Natural / Dry,,1550.0,2014.0,0.0,0,1,0.0,80.67,83.67,3.0,3.0
+Arabica,Honduras,Caturra,Washed / Wet,Green,1400.0,2017.0,0.12,0,1,0.0,81.92,82.2,0.28,0.28
+Arabica,Guatemala,Caturra,Washed / Wet,Green,1500.0,2014.0,0.1,0,1,0.0,83.25,83.23,-0.02,0.02
+Arabica,United States (Hawaii),Hawaiian Kona,Washed / Wet,Green,,2012.0,0.1,0,2,0.0,82.08,82.58,0.5,0.5
+Arabica,Taiwan,Sumatra,Pulped natural / honey,Green,1200.0,2015.0,0.0,0,0,0.0,86.58,82.5,-4.08,4.08
+Robusta,India,,,Green,750.0,2014.0,0.0,0,1,0.0,81.58,80.84,-0.74,0.74
+Arabica,Panama,Catuai,Washed / Wet,Green,1100.0,2012.0,0.0,0,4,0.0,82.75,81.43,-1.32,1.32
+Arabica,Taiwan,,,Blue-Green,200.0,2016.0,0.11,0,0,0.0,82.58,81.66,-0.92,0.92
+Arabica,Myanmar,Other,Washed / Wet,Green,3800.0,2015.0,0.0,0,2,0.0,80.5,81.44,0.94,0.94
+Arabica,"Tanzania, United Republic Of",,Natural / Dry,Bluish-Green,,2012.0,0.11,0,1,0.0,86.5,85.1,-1.4,1.4
+Arabica,Colombia,Caturra,Washed / Wet,Bluish-Green,1799.0,2016.0,0.0,0,5,0.0,83.5,83.3,-0.2,0.2
+Arabica,Mexico,Mundo Novo,Washed / Wet,Green,1250.0,2012.0,0.11,0,0,0.0,79.92,82.36,2.44,2.44
+Arabica,Mexico,Typica,Washed / Wet,Green,1100.0,2012.0,0.12,4,11,0.0,83.67,79.42,-4.25,4.25
+Arabica,Brazil,Bourbon,Natural / Dry,Green,944.0,2016.0,0.11,0,3,2.0,82.0,83.14,1.14,1.14
+Arabica,Guatemala,Caturra,Washed / Wet,Green,1706.88,2015.0,0.12,0,1,0.0,80.75,83.26,2.51,2.51
+Arabica,Brazil,Bourbon,Natural / Dry,Green,934.0,2016.0,0.11,0,7,2.0,83.92,82.01,-1.91,1.91
+Arabica,Ethiopia,,Washed / Wet,Green,1900.0,2015.0,0.1,0,18,0.0,85.42,84.24,-1.18,1.18
+Arabica,United States (Hawaii),Hawaiian Kona,Natural / Dry,Bluish-Green,,2013.0,0.0,0,1,0.0,82.25,82.95,0.7,0.7
+Arabica,Colombia,,,Green,,,0.1,1,3,0.0,78.0,82.7,4.7,4.7
+Arabica,Thailand,Caturra,Washed / Wet,Blue-Green,1450.0,2014.0,0.12,0,0,0.0,81.17,82.59,1.42,1.42
+Arabica,Brazil,,Natural / Dry,Green,,2017.0,0.11,0,55,1.0,70.67,79.44,8.77,8.77
+Arabica,Colombia,Other,Washed / Wet,Green,1450.0,2013.0,0.11,3,5,0.0,82.92,81.32,-1.6,1.6
+Arabica,Mexico,Other,Washed / Wet,Green,1600.0,2013.0,0.0,0,1,0.0,82.5,81.7,-0.8,0.8
+Arabica,Ecuador,,Natural / Dry,Bluish-Green,800.0,2013.0,0.09,0,0,0.0,83.83,81.32,-2.51,2.51
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1310.64,2012.0,0.11,0,15,0.0,75.58,79.63,4.05,4.05
+Arabica,Mexico,Bourbon,Washed / Wet,Green,1600.0,2014.0,0.0,0,0,0.0,78.5,80.31,1.81,1.81
+Arabica,Mexico,Catuai,Semi-washed / Semi-pulped,Green,1210.0,2012.0,0.13,0,7,0.0,80.83,82.25,1.42,1.42
+Arabica,Taiwan,Yellow Bourbon,Natural / Dry,Green,650.0,2016.0,0.0,0,0,0.0,82.75,82.2,-0.55,0.55
+Arabica,Indonesia,Mandheling,Natural / Dry,Bluish-Green,,2017.0,0.12,0,0,0.0,84.13,82.34,-1.79,1.79
+Arabica,Kenya,SL28,Washed / Wet,Green,1860.0,2013.0,0.11,0,1,0.0,86.0,84.02,-1.98,1.98
+Arabica,Taiwan,Typica,Washed / Wet,Blue-Green,900.0,2014.0,0.11,0,0,0.0,81.5,81.94,0.44,0.44
+Arabica,Brazil,Catuai,Natural / Dry,Green,1000.0,2011.0,0.12,0,2,0.0,84.92,84.56,-0.36,0.36
+Arabica,Colombia,Caturra,Washed / Wet,Green,1800.0,2012.0,0.11,0,6,0.0,84.58,83.29,-1.29,1.29
+Arabica,"Tanzania, United Republic Of",Other,Washed / Wet,Bluish-Green,,2014.0,0.12,0,3,0.0,82.5,81.35,-1.15,1.15
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1310.64,2013.0,0.11,0,0,0.0,82.5,83.01,0.51,0.51
+Arabica,Mexico,Typica,Semi-washed / Semi-pulped,Green,1550.0,2012.0,0.14,3,17,0.0,79.0,79.51,0.51,0.51
+Arabica,Mexico,Typica,Washed / Wet,,1450.0,2012.0,0.15,0,1,0.0,80.5,79.58,-0.92,0.92
+Robusta,India,,,Green,750.0,2014.0,0.0,0,0,0.0,82.58,80.85,-1.73,1.73
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1219.2,2017.0,0.1,0,1,0.0,82.75,82.06,-0.69,0.69
+Robusta,Uganda,,,Green,1600.0,2013.0,0.12,0,1,0.0,80.92,82.67,1.75,1.75
+Arabica,Colombia,Caturra,Washed / Wet,Green,1550.0,2014.0,0.12,0,1,0.0,83.58,84.25,0.67,0.67
+Arabica,Colombia,Caturra,Washed / Wet,Green,1799.0,2016.0,0.0,0,4,1.0,83.08,83.36,0.28,0.28
+Arabica,Colombia,Caturra,Washed / Wet,Green,1775.0,2015.0,0.12,4,2,0.0,84.25,83.47,-0.78,0.78
+Arabica,Colombia,,,,1800.0,,0.1,0,4,0.0,79.58,82.67,3.09,3.09
+Arabica,Honduras,Catuai,Washed / Wet,Green,1450.0,2014.0,0.1,0,4,0.0,69.33,72.04,2.71,2.71
+Arabica,Mexico,Other,Washed / Wet,Green,1100.0,2012.0,0.12,1,7,0.0,79.92,78.95,-0.97,0.97
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1310.64,2013.0,0.12,0,1,0.0,81.58,82.01,0.43,0.43
+Arabica,Colombia,Caturra,Washed / Wet,Green,1775.0,2015.0,0.12,0,1,0.0,84.92,83.74,-1.18,1.18
+Arabica,Costa Rica,Catuai,Washed / Wet,Bluish-Green,1100.0,2013.0,0.1,0,4,0.0,79.75,82.88,3.13,3.13
+Robusta,Uganda,,,Green,1367.0,2013.0,0.11,0,7,0.0,81.5,81.83,0.33,0.33
+Arabica,Myanmar,Other,Natural / Dry,Green,914.4,2015.0,0.11,1,26,0.0,80.25,80.65,0.4,0.4
+Arabica,Guatemala,Other,Washed / Wet,Green,1219.2,2014.0,0.11,0,3,0.0,80.5,80.04,-0.46,0.46
+Arabica,Honduras,Catuai,Washed / Wet,Green,1350.0,2015.0,0.11,0,2,0.0,82.25,82.02,-0.23,0.23
+Arabica,Honduras,Pacas,Natural / Dry,Green,1350.0,2014.0,0.11,0,7,0.0,76.0,80.63,4.63,4.63
+Arabica,Brazil,Catuai,Natural / Dry,,1150.0,2015.0,0.0,0,16,0.0,84.17,80.94,-3.23,3.23
+Arabica,Mexico,Typica,Washed / Wet,Green,1500.0,2013.0,0.11,0,2,0.0,83.17,81.95,-1.22,1.22
+Arabica,Taiwan,Yellow Bourbon,Washed / Wet,Green,650.0,2016.0,0.0,3,4,0.0,78.0,81.84,3.84,3.84
+Arabica,Colombia,Caturra,Washed / Wet,Blue-Green,1750.0,2013.0,0.0,0,1,0.0,83.75,82.7,-1.05,1.05
+Arabica,Taiwan,Typica,Washed / Wet,Green,600.0,2013.0,0.11,0,0,0.0,80.42,81.68,1.26,1.26
+Arabica,Colombia,,,,1880.0,2010.0,0.13,0,1,0.0,83.25,82.19,-1.06,1.06
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1310.64,2013.0,0.11,0,3,0.0,83.33,83.28,-0.05,0.05
+Arabica,Mexico,Typica,Semi-washed / Semi-pulped,Green,1250.0,2012.0,0.12,0,10,0.0,81.83,81.73,-0.1,0.1
+Arabica,Guatemala,Caturra,Washed / Wet,Green,1706.88,2015.0,0.12,0,7,0.0,84.0,82.44,-1.56,1.56
+Arabica,Honduras,Catuai,Washed / Wet,Green,1350.0,2015.0,0.09,0,2,0.0,80.75,80.51,-0.24,0.24
+Arabica,Colombia,Caturra,Washed / Wet,Green,1775.0,2012.0,0.11,0,0,0.0,83.5,82.78,-0.72,0.72
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,,2012.0,0.11,0,2,0.0,84.5,81.21,-3.29,3.29
+Arabica,United States (Hawaii),,,,,,0.02,3,12,0.0,81.83,82.45,0.62,0.62
+Arabica,Malawi,Gesha,Washed / Wet,Green,1450.0,2014.0,0.12,0,0,0.0,82.33,82.17,-0.16,0.16
+Arabica,Mexico,Bourbon,Washed / Wet,Green,1250.0,2012.0,0.12,0,12,0.0,76.08,81.09,5.01,5.01
+Arabica,Malawi,Gesha,Washed / Wet,Green,1100.0,2014.0,0.13,0,0,0.0,81.58,81.76,0.18,0.18
+Arabica,Brazil,Bourbon,Natural / Dry,Bluish-Green,934.0,2016.0,0.11,0,3,2.0,82.33,82.85,0.52,0.52
+Arabica,Colombia,Caturra,Washed / Wet,Blue-Green,1800.0,2013.0,0.0,1,0,0.0,85.92,83.29,-2.63,2.63
+Arabica,Guatemala,Caturra,Washed / Wet,Green,1524.0,2012.0,0.1,0,5,0.0,83.5,82.96,-0.54,0.54
+Arabica,Brazil,Bourbon,Natural / Dry,Green,1100.0,2014.0,0.11,0,0,0.0,82.25,81.88,-0.37,0.37
+Arabica,"Tanzania, United Republic Of",Other,Washed / Wet,Green,1620.0,2014.0,0.12,0,2,0.0,84.92,83.54,-1.38,1.38
+Arabica,Guatemala,Bourbon,Washed / Wet,Green,1310.64,2012.0,0.11,0,10,0.0,82.83,80.34,-2.49,2.49
+Arabica,Colombia,Caturra,Washed / Wet,Green,1500.0,2017.0,0.11,0,1,0.0,82.92,82.83,-0.09,0.09
+Arabica,Brazil,Moka Peaberry,Semi-washed / Semi-pulped,Green,,2014.0,0.11,0,16,0.0,82.92,80.88,-2.04,2.04
+Arabica,Malawi,Gesha,Washed / Wet,Green,1556.0,2014.0,0.13,0,0,0.0,81.83,82.2,0.37,0.37

@@ -1,0 +1,21 @@
+feature,importance
+category_two_defects,0.1598
+altitude_mean_meters,0.1554
+moisture,0.1007
+harvest_year,0.0811
+country_of_origin_Ethiopia,0.0554
+category_one_defects,0.0473
+country_of_origin_Mexico,0.0339
+country_of_origin_Haiti,0.0277
+variety_Bourbon,0.0211
+color_missing,0.0203
+country_of_origin_Nicaragua,0.0181
+color_Green,0.0171
+processing_method_Washed / Wet,0.0143
+variety_Typica,0.0139
+country_of_origin_Guatemala,0.0135
+country_of_origin_Colombia,0.0133
+variety_Other,0.0128
+processing_method_Natural / Dry,0.0127
+variety_missing,0.0126
+processing_method_Other,0.0123
